@@ -27,7 +27,7 @@ A Next.js application for managing customers and orders for a fictional bespoke 
 
 ## Project Structure
 
-\`\`\`
+```
 ├── components/
 │   └── CustomerTable.tsx    # Main table component with expandable rows
 ├── lib/
@@ -38,7 +38,7 @@ A Next.js application for managing customers and orders for a fictional bespoke 
 ├── types/
 │   └── index.ts           # TypeScript interfaces
 └── package.json
-\`\`\`
+```
 
 ## Key Features
 
